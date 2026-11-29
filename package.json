@@ -1,0 +1,29 @@
+{
+  "name": "lfd-sticky-notes",
+  "version": "1.2.0",
+  "description": "凌菲达智能便签 - 便签 / 日历 / 日程 三合一（uni-app + Vue3）",
+  "private": true,
+  "author": "广州凌菲达网络科技有限公司",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev:h5": "uni",
+    "build:h5": "uni build",
+    "dev:app": "uni -p app",
+    "build:app": "uni build -p app"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "^3.0.0-4020920240930001",
+    "@dcloudio/uni-app-plus": "^3.0.0-4020920240930001",
+    "@dcloudio/uni-components": "^3.0.0-4020920240930001",
+    "@dcloudio/uni-h5": "^3.0.0-4020920240930001",
+    "vue": "^3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-cli-shared": "^3.0.0-4020920240930001",
+    "@dcloudio/vite-plugin-uni": "^3.0.0-4020920240930001",
+    "vite": "^5.2.8"
+  },
+  "uni-app": {
+    "scripts": {}
+  }
+}

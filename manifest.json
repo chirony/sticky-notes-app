@@ -1,0 +1,67 @@
+{
+  "name": "凌菲达智能便签",
+  "appid": "",
+  "description": "便签 · 日历（农历/节日）· 日程提醒三合一智能便签",
+  "versionName": "1.2",
+  "versionCode": "120",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true,
+    "nvueStyleCompiler": "uni-app",
+    "compilerVersion": 3,
+    "splashscreen": {
+      "alwaysShowBeforeRender": true,
+      "waiting": true,
+      "autoclose": true,
+      "delay": 0
+    },
+    "modules": {
+      "Camera": {},
+      "Notifications": {}
+    },
+    "distribute": {
+      "android": {
+        "permissions": [
+          "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+          "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>",
+          "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+          "<uses-permission android:name=\"android.permission.READ_MEDIA_IMAGES\"/>",
+          "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+          "<uses-permission android:name=\"android.permission.VIBRATE\"/>",
+          "<uses-permission android:name=\"android.permission.POST_NOTIFICATIONS\"/>",
+          "<uses-permission android:name=\"android.permission.SCHEDULE_EXACT_ALARM\"/>"
+        ],
+        "minSdkVersion": 21,
+        "targetSdkVersion": 33,
+        "abiFilters": [
+          "armeabi-v7a",
+          "arm64-v8a"
+        ]
+      },
+      "sdkConfigs": {},
+      "icons": {
+        "android": {
+          "hdpi": "static/icons/72x72.png",
+          "xhdpi": "static/icons/96x96.png",
+          "xxhdpi": "static/icons/144x144.png",
+          "xxxhdpi": "static/icons/192x192.png"
+        }
+      }
+    }
+  },
+  "quickapp": {},
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "title": "凌菲达智能便签",
+    "router": {
+      "base": "./"
+    }
+  },
+  "vueVersion": "3"
+}

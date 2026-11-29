@@ -1,0 +1,21 @@
+/* 凌菲达智能便签 - 全局 SCSS 变量（HBuilderX 自动注入） */
+$lfd-primary: #311549;      // 品牌紫
+$lfd-accent: #DEF549;       // 荧光黄
+$lfd-bg: #F5F3F8;
+$lfd-card: #FFFFFF;
+$lfd-text: #1F1B2E;
+$lfd-muted: #8A8398;
+$lfd-danger: #E5484D;
+$lfd-success: #2BA471;
+
+$lfd-radius: 24rpx;
+$lfd-gap: 24rpx;
+
+/* uni-app 官方要求的基础变量，避免编译警告 */
+$uni-color-primary: $lfd-primary;
+$uni-color-success: $lfd-success;
+$uni-color-warning: #F5A623;
+$uni-color-error: $lfd-danger;
+$uni-text-color: $lfd-text;
+$uni-bg-color: $lfd-bg;
+$uni-border-color: #E6E2EE;
